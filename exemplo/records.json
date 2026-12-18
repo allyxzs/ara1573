@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Collective title application",
+      "kind": "title",
+      "level": 5,
+      "status": "in_process",
+      "evidence": 6
+    },
+    {
+      "name": "Community self-recognition record",
+      "kind": "recognition",
+      "level": 4,
+      "status": "recognized",
+      "evidence": 3
+    },
+    {
+      "name": "Traditional festival safeguarding",
+      "kind": "culture",
+      "level": 3,
+      "status": "in_process",
+      "evidence": 2
+    },
+    {
+      "name": "Water supply request",
+      "kind": "infrastructure",
+      "level": 4,
+      "status": "pending",
+      "evidence": 1
+    },
+    {
+      "name": "Elders oral-history archive",
+      "kind": "memory",
+      "level": 3,
+      "status": "in_process",
+      "evidence": 0
+    },
+    {
+      "name": "Boundary survey documents",
+      "kind": "title",
+      "level": 5,
+      "status": "pending",
+      "evidence": 2
+    }
+  ]
+}
